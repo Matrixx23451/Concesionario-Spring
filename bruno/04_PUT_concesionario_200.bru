@@ -1,0 +1,21 @@
+meta {
+  name: 04 PUT concesionario 200
+  type: http
+  seq: 6
+}
+
+put {
+  url: http://localhost:8080/api/v1/dealerships/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "AutoMadrid Central",
+    "city": "Madrid",
+    "foundedYear": 2005,
+    "type": "OFFICIAL",
+    "openWeekends": true
+  }
+}

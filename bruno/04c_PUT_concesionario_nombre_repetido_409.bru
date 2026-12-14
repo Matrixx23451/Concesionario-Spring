@@ -1,0 +1,21 @@
+meta {
+  name: 04c PUT concesionario nombre repetido 409
+  type: http
+  seq: 8
+}
+
+put {
+  url: http://localhost:8080/api/v1/dealerships/2
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "AutoMadrid Central",
+    "city": "Barcelona",
+    "foundedYear": 2012,
+    "type": "MULTIBRAND",
+    "openWeekends": true
+  }
+}

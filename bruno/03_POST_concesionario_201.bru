@@ -1,0 +1,21 @@
+meta {
+  name: 03 POST concesionario 201
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/api/v1/dealerships
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "AutoBilbao Norte",
+    "city": "Bilbao",
+    "foundedYear": 2021,
+    "type": "OFFICIAL",
+    "openWeekends": true
+  }
+}

@@ -1,0 +1,22 @@
+meta {
+  name: 09b POST coche concesionario inexistente 404
+  type: http
+  seq: 19
+}
+
+post {
+  url: http://localhost:8080/api/v1/cars
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "model": "Renault Clio",
+    "fuelType": "GASOLINE",
+    "price": 18500.0,
+    "year": 2024,
+    "registrationDate": "2024-06-01",
+    "dealershipId": 999
+  }
+}

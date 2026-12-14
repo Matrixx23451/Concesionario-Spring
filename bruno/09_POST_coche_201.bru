@@ -1,0 +1,22 @@
+meta {
+  name: 09 POST coche 201
+  type: http
+  seq: 18
+}
+
+post {
+  url: http://localhost:8080/api/v1/cars
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "model": "Kia Niro EV",
+    "fuelType": "ELECTRIC",
+    "price": 36900.0,
+    "year": 2025,
+    "registrationDate": "2025-05-12",
+    "dealershipId": 1
+  }
+}

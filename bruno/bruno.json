@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "API Concesionarios",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
