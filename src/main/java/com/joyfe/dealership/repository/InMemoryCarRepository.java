@@ -10,6 +10,7 @@ import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
 
+// Singleton compartido entre hilos: ConcurrentHashMap y AtomicLong son seguros en concurrencia.
 @Repository
 public class InMemoryCarRepository implements CarRepository {
 
@@ -18,7 +19,7 @@ public class InMemoryCarRepository implements CarRepository {
 
     @Override
     public Long nextId() {
-        return sequence.incrementAndGet();
+        return sequence.incrementAndGet(); // Nunca usa count() + 1 para no repetir IDs tras borrar
     }
 
     @Override

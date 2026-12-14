@@ -8,6 +8,7 @@ import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.stereotype.Component;
 
+// Carga los datos iniciales de ejemplo al arrancar la aplicación.
 @Component
 public class DataLoader implements ApplicationRunner {
 

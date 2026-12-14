@@ -10,6 +10,7 @@ import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
 
+// Singleton compartido entre hilos: ConcurrentHashMap y AtomicLong evitan condiciones de carrera.
 @Repository
 public class InMemoryDealershipRepository implements DealershipRepository {
 
@@ -18,7 +19,7 @@ public class InMemoryDealershipRepository implements DealershipRepository {
 
     @Override
     public Long nextId() {
-        return sequence.incrementAndGet();
+        return sequence.incrementAndGet(); // Incrementa y devuelve el siguiente id de forma atómica
     }
 
     @Override
@@ -32,6 +33,7 @@ public class InMemoryDealershipRepository implements DealershipRepository {
         return Optional.ofNullable(dealerships.get(id));
     }
 
+    // ConcurrentHashMap no garantiza orden de inserción: ordenamos por id para dar siempre el mismo orden
     @Override
     public List<Dealership> findAll() {
         return dealerships.values().stream()

@@ -5,9 +5,11 @@ import com.joyfe.dealership.dto.DealershipResponse;
 import com.joyfe.dealership.model.Dealership;
 import org.springframework.stereotype.Component;
 
+// Convierte entre DTOs de concesionario y el modelo de dominio.
 @Component
 public class DealershipMapper {
 
+    // El id no viene en la petición: se recibe aparte desde el repositorio o la ruta
     public Dealership toEntity(Long id, DealershipRequest request) {
         return new Dealership(
                 id,

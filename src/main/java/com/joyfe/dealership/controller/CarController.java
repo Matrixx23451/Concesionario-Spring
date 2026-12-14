@@ -20,6 +20,7 @@ import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 import java.net.URI;
 import java.util.List;
 
+// Solo traduce peticiones HTTP y delega en el servicio (nunca usa repositorios).
 @RestController
 @RequestMapping("/api/v1/cars")
 public class CarController {

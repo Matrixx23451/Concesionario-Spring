@@ -17,6 +17,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+// Lógica de negocio y validaciones manuales de coches: sin Bean Validation.
 @Service
 public class CarService {
 

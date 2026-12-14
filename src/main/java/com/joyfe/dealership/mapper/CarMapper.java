@@ -6,6 +6,7 @@ import com.joyfe.dealership.model.Car;
 import com.joyfe.dealership.model.Dealership;
 import org.springframework.stereotype.Component;
 
+// Convierte entre DTOs de coche y el modelo de dominio.
 @Component
 public class CarMapper {
 

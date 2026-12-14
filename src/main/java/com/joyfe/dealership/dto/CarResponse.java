@@ -4,6 +4,7 @@ import com.joyfe.dealership.model.FuelType;
 
 import java.time.LocalDate;
 
+// DTO de salida: enriquece la respuesta con dealershipName sin exponer el modelo interno.
 public record CarResponse(
         Long id,
         String model,

@@ -18,6 +18,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+// Lógica de negocio de concesionarios: recibe y devuelve DTOs, sin conocer HTTP.
 @Service
 public class DealershipService {
 
